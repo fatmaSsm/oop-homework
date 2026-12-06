@@ -1,0 +1,11 @@
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\bin\Debug\net9.0\AnimalSoundAppClasses.deps.json
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\bin\Debug\net9.0\AnimalSoundAppClasses.dll
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\bin\Debug\net9.0\AnimalSoundAppClasses.pdb
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\AnimalSoundAppClasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\AnimalSoundAppClasses.AssemblyInfoInputs.cache
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\AnimalSoundAppClasses.AssemblyInfo.cs
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\AnimalSoundAppClasses.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\AnimalSoundAppClasses.dll
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\refint\AnimalSoundAppClasses.dll
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\AnimalSoundAppClasses.pdb
+C:\Users\lenovo\Desktop\AnimalSoundApp\AnimalSoundAppClasses\obj\Debug\net9.0\ref\AnimalSoundAppClasses.dll
